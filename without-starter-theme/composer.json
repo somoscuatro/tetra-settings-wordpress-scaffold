@@ -16,8 +16,6 @@
 		"lint:fix": "",
 		"sniff": "vendor/bin/phpstan analyse --memory-limit 1G",
 		"post-install-cmd": [
-			"patch -N ./vendor/php-stubs/wp-cli-stubs/wp-cli-stubs.php < ./patches/wp-cli-stubs-php82.patch || true",
-			"patch -N ./vendor/php-stubs/wp-cli-stubs/wp-cli-commands-stubs.php < ./patches/wp-cli-commands-stubs-php82.patch || true",
 			"vendor/bin/generate-stubs ./vendor/timber --out=vendor/php-stubs/timber-stubs/timber-stubs.php --force"
 		]
 	},
@@ -38,7 +36,7 @@
 	},
 	"config": {
 		"platform": {
-			"php": "8.2"
+			"php": "8.4"
 		},
 		"allow-plugins": {
 			"dealerdirect/phpcodesniffer-composer-installer": true,
