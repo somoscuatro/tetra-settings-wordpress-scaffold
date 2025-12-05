@@ -15,9 +15,9 @@ echo "v$new_version" >.github/.version
 files_to_update=(
   "composer.json"
   "package.json"
-  "wp-content/themes/sc-starter-theme/style.css"
-  "wp-content/themes/sc-starter-theme/composer.json"
-  "wp-content/themes/sc-starter-theme/package.json"
+  "wp-content/themes/tetra-starter-wordpress-theme/style.css"
+  "wp-content/themes/tetra-starter-wordpress-theme/composer.json"
+  "wp-content/themes/tetra-starter-wordpress-theme/package.json"
 )
 
 # Loop through the files and update the version

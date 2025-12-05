@@ -1,6 +1,6 @@
 # Dist folders
-wp-content/themes/sc-starter-theme/dist
-wp-content/themes/sc-starter-theme/src/blocks/**/fields.json
+wp-content/themes/tetra-starter-wordpress-theme/dist
+wp-content/themes/tetra-starter-wordpress-theme/src/blocks/**/fields.json
 
 # WordPress
 /wp-config.php
@@ -41,7 +41,7 @@ wp-content/themes/sc-starter-theme/src/blocks/**/fields.json
 # Dependencies
 .pnpm-store
 /vendor
-/wp-content/themes/sc-starter-theme/vendor
+/wp-content/themes/tetra-starter-wordpress-theme/vendor
 node_modules/
 
 # SQL dumps

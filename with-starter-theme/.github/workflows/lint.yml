@@ -64,7 +64,7 @@ jobs:
           restore-keys: ${{ runner.os }}-composer-
 
       - name: Install theme dependencies
-        run: cd wp-content/themes/sc-starter-theme && composer install
+        run: cd wp-content/themes/tetra-starter-wordpress-theme && composer install
 
       - name: Install dependencies
         run: composer install
