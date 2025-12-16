@@ -8,15 +8,15 @@
 		"url": "author-url"
 	},
 	"scripts": {
-		"setup:dev": "concurrently \"composer install\" \"pnpm run setup\" ",
-		"lint": "pnpm run lint:php",
+		"setup:dev": "concurrently \"composer install\" \"bun run setup\" ",
+		"lint": "bun run lint:php",
 		"lint:php": "composer lint",
-		"lint-fix": "pnpm run lint-fix:php",
+		"lint-fix": "bun run lint-fix:php",
 		"lint-fix:php": "composer lint:fix",
-		"sniff": "pnpm run sniff:php",
+		"sniff": "bun run sniff:php",
 		"sniff:php": "composer sniff",
 		"bump-version": "bash .github/scripts/bump-project-version.sh",
-		"deploy": "pnpm run bump-version && git push origin main && git push origin --tags && bash .github/scripts/create-release-notes.sh && gh release create \"$(<.github/.version)\" --title \"$(<.github/.version)\" --notes \"$(<.github/.release-notes)\""
+		"deploy": "bun run bump-version && git push origin main && git push origin --tags && bash .github/scripts/create-release-notes.sh && gh release create \"$(<.github/.version)\" --title \"$(<.github/.version)\" --notes \"$(<.github/.release-notes)\""
 	},
 	"devDependencies": {
 		"@commitlint/cli": "^20.2.0",
