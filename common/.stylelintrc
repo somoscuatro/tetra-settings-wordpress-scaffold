@@ -1,41 +1,58 @@
 {
 	"extends": "stylelint-config-recommended",
-	"ignoreFiles": ["**/dist/**", "**/vendor/**"],
+	"ignoreFiles": [
+		"**/dist/**",
+		"**/vendor/**"
+	],
 	"rules": {
 		"at-rule-no-unknown": [
 			true,
 			{
-				"ignoreAtRules": ["extend"]
+				"ignoreAtRules": [
+					"extend",
+					"source",
+					"theme"
+				]
 			}
 		],
-		"color-hex-length": "short",
+		"color-hex-length": "long",
 		"color-named": "never",
 		"comment-empty-line-before": [
 			"always",
 			{
-				"ignore": ["stylelint-commands"]
+				"ignore": [
+					"stylelint-commands"
+				]
 			}
 		],
 		"declaration-block-no-duplicate-properties": [
 			true,
 			{
-				"ignore": ["consecutive-duplicates"]
+				"ignore": [
+					"consecutive-duplicates"
+				]
 			}
 		],
 		"declaration-property-unit-allowed-list": {
-			"line-height": ["px"]
+			"line-height": [
+				"px"
+			]
 		},
 		"font-family-name-quotes": "always-where-recommended",
 		"font-weight-notation": [
 			"numeric",
 			{
-				"ignore": ["relative"]
+				"ignore": [
+					"relative"
+				]
 			}
 		],
 		"function-name-case": [
 			"lower",
 			{
-				"ignoreFunctions": ["/^DXImageTransform.Microsoft.*$/"]
+				"ignoreFunctions": [
+					"/^DXImageTransform.Microsoft.*$/"
+				]
 			}
 		],
 		"function-url-quotes": "never",
